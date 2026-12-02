@@ -26,7 +26,7 @@
     <footer class="site-footer"><div class="shell footer-grid">
       <div class="footer-brand"><a class="identity" href="index.html" style="color:white">${logo}</a><p>Modern teaching, clear purpose and a learning experience built around understanding.</p></div>
       <div class="footer-col"><small>Explore</small><a href="programmes.html">Programmes</a><a href="about.html">Our story</a><a href="faculty.html">Faculty</a><a href="student-life.html">Student life</a></div>
-      <div class="footer-col"><small>Contact</small><a href="tel:+94757147018">075 714 7018</a><a href="tel:+94719319734">071 931 9734</a><a href="mailto:towerhilledu@gmail.com">towerhilledu@gmail.com</a><a href="https://www.instagram.com/towerhill_edu/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      <div class="footer-col"><small>Contact</small><a href="tel:+94769158234">076 915 8234</a><a href="tel:+94719319734">071 931 9734</a><a href="mailto:towerhilledu@gmail.com">towerhilledu@gmail.com</a><a href="https://www.instagram.com/towerhill_edu/" target="_blank" rel="noopener">Instagram ↗</a></div>
       <div class="footer-col"><small>Visit</small><span>19/1, Circular Road</span><span>Sarikkamulla, Keselwatta</span><span>Panadura, Sri Lanka</span><a href="https://www.google.com/maps/search/?api=1&query=19%2F1%20Circular%20Road%20Sarikkamulla%20Keselwatta%20Panadura" target="_blank" rel="noopener">Open directions ↗</a></div>
     </div><div class="shell footer-bottom"><span>© <b data-year></b> Tower Hill Educational Institute</span><span>Seek knowledge from cradle to grave.</span></div></footer>`;
 
@@ -90,6 +90,6 @@
   const form=document.querySelector('[data-whatsapp-form]');
   if(form) form.addEventListener('submit',e=>{
     e.preventDefault();const d=new FormData(form);const text=['Hi Tower Hill, I would like help finding the right class.','',`Student: ${d.get('name')}`,`Syllabus: ${d.get('syllabus')}`,`Level: ${d.get('level')}`,`Subject: ${d.get('subject')}`,d.get('message')?`Question: ${d.get('message')}`:'','', 'Please share the suitable class options.'].filter(Boolean).join('\n');
-    window.open(`https://wa.me/94757147018?text=${encodeURIComponent(text)}`,'_blank','noopener,noreferrer');
+    window.open(`https://wa.me/94769158234?text=${encodeURIComponent(text)}`,'_blank','noopener,noreferrer');
   });
 })();
